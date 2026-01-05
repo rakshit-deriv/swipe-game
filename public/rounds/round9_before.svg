@@ -1,0 +1,25 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1a1a2e"/>
+  <line x1="60" y1="120" x2="740" y2="120" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="255" x2="740" y2="255" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="390" x2="740" y2="390" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="525" x2="740" y2="525" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="60" x2="60" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="128" y1="60" x2="128" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="196" y1="60" x2="196" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="264" y1="60" x2="264" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="332" y1="60" x2="332" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="400" y1="60" x2="400" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="468" y1="60" x2="468" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="536" y1="60" x2="536" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="604" y1="60" x2="604" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="672" y1="60" x2="672" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="740" y1="60" x2="740" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <path d="M 60 383.0976987637163 L 120 390.7912480776779 L 180 386.9032074075326 L 240 389.47760485130266 L 300 377.27471624536923 L 360 362.98993631394154 L 420 358.57284811090375 L 480 367.03672646337606 L 540 374.8305267809015 L 600 378.93285038647446" fill="none" stroke="#00ff88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="600" y1="60" x2="600" y2="540" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="60" y1="60" x2="60" y2="540" stroke="#ffffff" stroke-width="2"/>
+  <line x1="60" y1="540" x2="740" y2="540" stroke="#ffffff" stroke-width="2"/>
+  <text x="400" y="580" fill="#ffffff" text-anchor="middle" font-family="Arial" font-size="14">Time</text>
+  <text x="400" y="30" fill="#ffffff" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Round 9 - Make Your Prediction</text>
+  <text x="400" y="55" fill="#ff6b6b" text-anchor="middle" font-family="Arial" font-size="14">What happens next?</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1a1a2e"/>
+  <line x1="60" y1="120" x2="740" y2="120" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="255" x2="740" y2="255" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="390" x2="740" y2="390" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="525" x2="740" y2="525" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="60" y1="60" x2="60" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="128" y1="60" x2="128" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="196" y1="60" x2="196" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="264" y1="60" x2="264" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="332" y1="60" x2="332" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="400" y1="60" x2="400" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="468" y1="60" x2="468" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="536" y1="60" x2="536" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="604" y1="60" x2="604" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="672" y1="60" x2="672" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <line x1="740" y1="60" x2="740" y2="540" stroke="#2a2a3e" stroke-width="1"/>
+  <path d="M 60 418.14068511068405 L 120 400.6675826808036 L 180 419.61555648057544 L 240 423.78481294006195 L 300 439.4531647333095 L 360 420.4482164584661 L 420 419.49366766720993 L 480 404.1250552980408 L 540 407.5636946828757 L 600 416.5667530983553 L 660 496.5667530983553 L 720 556.5667530983553" fill="none" stroke="#ff4444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="60" x2="60" y2="540" stroke="#ffffff" stroke-width="2"/>
+  <line x1="60" y1="540" x2="740" y2="540" stroke="#ffffff" stroke-width="2"/>
+  <text x="400" y="580" fill="#ffffff" text-anchor="middle" font-family="Arial" font-size="14">Time</text>
+  <text x="400" y="30" fill="#ff4444" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Round 7 - Market Went DOWN!</text>
+</svg>
